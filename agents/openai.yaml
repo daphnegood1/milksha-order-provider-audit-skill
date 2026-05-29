@@ -1,0 +1,4 @@
+interface:
+  display_name: "Milksha Order Provider Audit"
+  short_description: "Audit Milksha takeout and delivery providers."
+  default_prompt: "Use $milksha-order-provider-audit to build or update a Milksha takeout/delivery provider analysis site."
